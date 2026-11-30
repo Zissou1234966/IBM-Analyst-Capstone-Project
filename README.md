@@ -1,1 +1,1 @@
-[Link Here](https://us1.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FPeer%2BGraded%2BAssignment%253A%2BPart%2BA&action=view&mode=dashboard&subView=model000001a20e1db74e_00000003&nav_filter=true)
+[Cognos Dashboard Link Here](https://us1.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FPeer%2BGraded%2BAssignment%253A%2BPart%2BA&action=view&mode=dashboard&subView=model000001a20e1db74e_00000003&nav_filter=true)
